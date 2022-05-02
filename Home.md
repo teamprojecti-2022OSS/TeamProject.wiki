@@ -8,7 +8,7 @@
 
 0. [Home](https://github.com/teamprojecti-2022OSS/TeamProject/wiki)
 1. **계획**
-   - 프로젝트 계획
+   - [프로젝트 계획](https://github.com/teamprojecti-2022OSS/TeamProject/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B3%84%ED%9A%8D)
    - [함수 및 구조체 설계](https://github.com/teamprojecti-2022OSS/TeamProject/wiki/%ED%95%A8%EC%88%98-%EB%B0%8F-%EA%B5%AC%EC%A1%B0%EC%B2%B4-%EC%84%A4%EA%B3%84#1-%EC%A0%90%EC%9E%A5%EC%9D%84-%EC%9C%84%ED%95%9C-%EB%A9%94%EB%89%B4-%EA%B5%AC%EC%84%B1)
 2. **프로젝트**
    - 프로젝트 설명
