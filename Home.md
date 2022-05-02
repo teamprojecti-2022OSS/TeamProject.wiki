@@ -6,7 +6,7 @@
 
 ## 목차
 
-0. [home]:(https://github.com/teamprojecti-2022OSS/TeamProject/wiki)
+0. [Home](https://github.com/teamprojecti-2022OSS/TeamProject/wiki)
 1. **계획**
    - 프로젝트 계획
    - 함수 및 구조체 설계
