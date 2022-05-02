@@ -14,6 +14,6 @@
    - 프로젝트 설명
    - 수정사항
 3. **협업**
-   - 참여자
+   - [참여자](https://github.com/teamprojecti-2022OSS/TeamProject/wiki/%EC%B0%B8%EC%97%AC%EC%9E%90)
    - 개발일지
 4. **회고**
