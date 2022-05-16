@@ -10,5 +10,5 @@
    - [📝 함수 설명 및 결과](https://github.com/teamprojecti-2022OSS/TeamProject/wiki/%ED%95%A8%EC%88%98-%EC%84%A4%EB%AA%85-%EB%B0%8F-%EA%B2%B0%EA%B3%BC)
 3. **👯 협업**
    - [✋ 참여자](https://github.com/teamprojecti-2022OSS/TeamProject/wiki/%EC%B0%B8%EC%97%AC%EC%9E%90)
-   - [📋개발일지](https://github.com/teamprojecti-2022OSS/TeamProject/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
+   - [📋개발일지 및 함수 담당자](https://github.com/teamprojecti-2022OSS/TeamProject/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 4. **😄 회고**
